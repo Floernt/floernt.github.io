@@ -25,7 +25,7 @@ Dualité, c'est enfin une lutte et un combat entre ma technophilie et une forme 
 
 ## La newsletter 
 
-Si vous souhaitez recevoir directement mes notes dans votre boîte mail, vous pouvez <a href="https://dualit.substack.com/subscribe?params=%5Bobject%20Object%5D">vous abonner à la newsletter ici</a></li>
+Si vous souhaitez recevoir directement mes notes dans votre boîte mail, vous pouvez <a href="https://dualite.substack.com/subscribe?params=%5Bobject%20Object%5D">vous abonner à la newsletter ici</a></li>
 
 ---
 
