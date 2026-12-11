@@ -1,7 +1,7 @@
 ---
 title: "La pharmacologie"
 date: 2026-03-03
-lastmod: 2026-10-09
+lastmod: 2026-12-11
 ---
 
 ← [Retour au glossaire](/glossaire/)
@@ -37,6 +37,7 @@ Les "pratiques thérapeutiques" que je décris sont des gestes pharmacologiques.
 - [Éthique et conformité. Au delà de la hype.](https://reflexions.florianernotte.be/post/ethique-conformit%C3%A9/)
 - [Point d'entrée#4 : expression, pensée et singularité](https://reflexions.florianernotte.be/post/expression-pensee-singularite-ia/)
 - [Qui pense quand je pense ? Lecture de Benoît Bergeret](https://reflexions.florianernotte.be/post/qui-pense-quand-je-pense/)
+- [L'individuation au travers d'un dispositif génératif](https://reflexions.florianernotte.be/post/individuation-dispositif-generatif/)
 
 ---
 

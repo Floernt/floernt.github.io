@@ -1,7 +1,7 @@
 ---
 title: "Individuation"
 date: 2026-03-03
-lastmod: 2026-10-06
+lastmod: 2026-12-11
 slug: individuation
 ---
 
@@ -33,6 +33,7 @@ This is why the practices I describe (grammatizing, observing, remaining the aut
 - [Knowing without doing. Doing without knowing.](https://reflexions.florianernotte.be/post/depossession-operatoire/)
 - [Grammatize and observe.](https://reflexions.florianernotte.be/post/grammatiser-observer/)
 - [Entry Point#2: AI & effort](https://reflexions.florianernotte.be/en/post/ai-writing-effort/)
+- [Individuation through a Generative Device](https://reflexions.florianernotte.be/en/post/individuation-generative-device/)
 
 ---
 

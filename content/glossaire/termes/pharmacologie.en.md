@@ -1,7 +1,7 @@
 ---
 title: "Pharmacology"
 date: 2026-03-03
-lastmod: 2026-10-09
+lastmod: 2026-12-11
 slug: pharmacology
 ---
 
@@ -40,6 +40,7 @@ The "therapeutic practices" I describe are pharmacological gestures. They are no
 - [Ethics and compliance. Beyond the hype.](https://reflexions.florianernotte.be/post/ethique-conformit%C3%A9/)
 - [Entry Point#4: expression, thought and singularity](https://reflexions.florianernotte.be/en/post/expression-thought-singularity-ai/)
 - [Who Thinks When I Think? Reading Benoît Bergeret](https://reflexions.florianernotte.be/en/post/who-thinks-when-i-think/)
+- [Individuation through a Generative Device](https://reflexions.florianernotte.be/en/post/individuation-generative-device/)
 
 ---
 
