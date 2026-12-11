@@ -39,6 +39,7 @@ Qualifier ces machines de « génératives » plutôt que d'« intelligentes » 
 - [Point d'entrée#1 : lecture & oralité](https://reflexions.florianernotte.be/post/lecture-oralite-ecrit-ia/)
 - [Point d'entrée#2 : IA & effort](https://reflexions.florianernotte.be/post/ia-ecriture-effort/)
 - [Point d'entrée#4 : expression, pensée et singularité](https://reflexions.florianernotte.be/post/expression-pensee-singularite-ia/)
+- [Point d'entrée#5 : le bocage de la pensée](https://reflexions.florianernotte.be/post/thoreau-bocage-pensee/)
 
 ---
 

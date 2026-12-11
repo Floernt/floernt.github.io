@@ -40,6 +40,7 @@ Qualifying these machines as "generative" rather than "intelligent" displaces th
 - [Entry Point#1: reading & orality](https://reflexions.florianernotte.be/en/post/reading-orality-writing-ai/)
 - [Entry Point#2: AI & effort](https://reflexions.florianernotte.be/en/post/ai-writing-effort/)
 - [Entry Point#4: expression, thought and singularity](https://reflexions.florianernotte.be/en/post/expression-thought-singularity-ai/)
+- [Entry Point#5: the grove of thought](https://reflexions.florianernotte.be/en/post/thoreau-grove-thought/)
 
 ---
 
