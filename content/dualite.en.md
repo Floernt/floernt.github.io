@@ -27,7 +27,7 @@ Duality is finally a struggle and a fight between my technophilia and a form of 
 
 ## Newsletter
 
-If you would like to receive my notes directly in your mailbox, you can <a href="https://dualit.substack.com/subscribe?params=%5Bobject%20Object%5D">subscribe to the newsletter here</a>
+If you would like to receive my notes directly in your mailbox, you can <a href="https://dualite.substack.com/subscribe?params=%5Bobject%20Object%5D">subscribe to the newsletter here</a>
 
 ---
 
