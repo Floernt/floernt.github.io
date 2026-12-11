@@ -1,7 +1,7 @@
 ---
 title: "L'individuation"
 date: 2026-03-03
-lastmod: 2026-10-06
+lastmod: 2026-12-11
 ---
 
 ← [Retour au glossaire](/glossaire/)
@@ -32,6 +32,7 @@ C'est pourquoi les pratiques que je décris (grammatiser, observer, rester auteu
 - [Savoir sans faire. Faire sans savoir.](https://reflexions.florianernotte.be/post/depossession-operatoire/)
 - [Grammatiser et observer.](https://reflexions.florianernotte.be/post/grammatiser-observer/)
 - [Point d'entrée#2 : IA & effort](https://reflexions.florianernotte.be/post/ia-ecriture-effort/)
+- [L'individuation au travers d'un dispositif génératif](https://reflexions.florianernotte.be/post/individuation-dispositif-generatif/)
 
 ---
 

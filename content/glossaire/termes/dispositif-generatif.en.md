@@ -1,7 +1,7 @@
 ---
 title: "Generative Device"
 date: 2026-09-15
-lastmod: 2026-10-06
+lastmod: 2026-12-11
 slug: generative-device
 ---
 
@@ -41,6 +41,7 @@ Qualifying these machines as "generative" rather than "intelligent" displaces th
 - [Entry Point#2: AI & effort](https://reflexions.florianernotte.be/en/post/ai-writing-effort/)
 - [Entry Point#4: expression, thought and singularity](https://reflexions.florianernotte.be/en/post/expression-thought-singularity-ai/)
 - [Entry Point#5: the grove of thought](https://reflexions.florianernotte.be/en/post/thoreau-grove-thought/)
+- [Individuation through a Generative Device](https://reflexions.florianernotte.be/en/post/individuation-generative-device/)
 
 ---
 
